@@ -15,3 +15,9 @@ git push -f origin <new branch>
 $ git push origin --delete <branch_name>
 $ git branch -d <branch_name>
 ```
+
+## Configure tracking branch
+```
+git branch --set-upstream-to=origin/master ngocson2vn/ansible-datadog-agent
+git branch -vv
+```
