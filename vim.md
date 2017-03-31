@@ -1,5 +1,5 @@
 ## Set directories
-mkdir ~/.vim/.backup ~/.vim/.swp ~/.vim/.undo
+mkdir -p ~/.vim/.backup ~/.vim/.swp ~/.vim/.undo
 
 Now, put these lines in your vimrc file.
 
