@@ -21,3 +21,8 @@ $ git branch -d <branch_name>
 git branch --set-upstream-to=origin/master ngocson2vn/ansible-datadog-agent
 git branch -vv
 ```
+
+## Change commit author
+```
+git commit --amend --author="John Doe <john@doe.org>"
+```
