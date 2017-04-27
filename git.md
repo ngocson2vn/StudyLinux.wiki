@@ -26,3 +26,9 @@ git branch -vv
 ```
 git commit --amend --author="John Doe <john@doe.org>"
 ```
+
+## Only merge a commit from other branch
+```
+git cherry-pick <commit-id>
+# <commit-id> belongs to other branch
+``` 
